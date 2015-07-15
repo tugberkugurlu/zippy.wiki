@@ -12,16 +12,16 @@ Install latest:
 zippy install my-foo
 ```
 
-### push \<package-name\>.zip --source \<source\>
+### push \<package-name\>.zip --version \<semver\> --source \<source\>
 
 ```
-zippy push my-foo.zip --source http://example.com/zippy
+zippy push my-foo.zip --version 1.0.2-rc2--source http://example.com/zippy
 ```
 
 Pushes to default source (whatever that is):
 
 ```
-zippy push my-foo.zip
+zippy push my-foo.zip --version 1.0.2-rc2
 ```
 
 ### pack \<manifest-file-name\>.zippy --out \<output-path\>
