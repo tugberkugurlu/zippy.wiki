@@ -37,6 +37,11 @@ zippy push my-foo.zippy
 	"includedFiles": [
 		"./artifacts/product/**",
 		"./artifacts/licenses/*.txt"
+	],
+	
+	"properties": [
+		{ "author", "Tugberk Ugurlu" },
+		{ "description", "Lorem ipsum foo bar" }
 	]
 }
 ```
