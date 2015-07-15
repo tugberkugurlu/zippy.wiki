@@ -40,8 +40,8 @@ zippy push my-foo.zippy
 	],
 	
 	"properties": [
-		{ "author", "Tugberk Ugurlu" },
-		{ "description", "Lorem ipsum foo bar" }
+		{ "author": "Tugberk Ugurlu" },
+		{ "description": "Lorem ipsum foo bar" }
 	]
 }
 ```
