@@ -12,7 +12,7 @@ Install latest:
 zippy install my-foo
 ```
 
-### push <package-name>.zip --source <source>
+### push \<package-name\>.zip --source \<source\>
 
 ```
 zippy push my-foo --source http://example.com/zippy
