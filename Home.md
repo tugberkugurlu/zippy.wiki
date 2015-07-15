@@ -15,11 +15,17 @@ zippy install my-foo
 ### push \<package-name\>.zip --source \<source\>
 
 ```
-zippy push my-foo --source http://example.com/zippy
+zippy push my-foo.zip --source http://example.com/zippy
 ```
 
 Pushes to default source (whatever that is):
 
 ```
-zippy push my-foo
+zippy push my-foo.zip
+```
+
+### pack \<manifest-file-name\>.zippy --out \<output-path\>
+
+```
+zippy push my-foo.zippy
 ```
