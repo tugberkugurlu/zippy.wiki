@@ -27,6 +27,12 @@ zippy push my-foo.zip --version 1.0.2-rc2
 ### pack \<manifest-file-name\>.zippy --out \<output-path\>
 
 ```
+zippy push my-foo.zippy --out ./packages
+```
+
+Out to current directory:
+
+```
 zippy push my-foo.zippy
 ```
 
