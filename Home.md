@@ -1,6 +1,6 @@
 ## Command Line Interface
 
-### install <package-name> --version  <sem-ver>
+### install \<package-name\> --version  \<sem-ver\>
 
 ```
 zippy install my-foo --version 1.0.0
