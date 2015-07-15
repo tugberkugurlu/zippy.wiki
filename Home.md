@@ -29,3 +29,14 @@ zippy push my-foo.zip
 ```
 zippy push my-foo.zippy
 ```
+
+## Manifest Example
+
+```json
+{
+	"includedFiles": [
+		"./artifacts/product/**",
+		"./artifacts/licenses/*.txt"
+	]
+}
+```
