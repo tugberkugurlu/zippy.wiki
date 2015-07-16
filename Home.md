@@ -1,6 +1,6 @@
 ## Command Line Interface
 
-### install \<package-name\> -v|--version \<sem-ver\> -out|--outputDirectory \<output-directory\>
+### install \<package-name\> -v|--version \<sem-ver\> -out|--outputDirectory \<output-directory\> -s|--source \<zippy-endpoint\>
 
 ```
 zippy install my-foo --version 1.0.0
