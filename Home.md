@@ -24,7 +24,7 @@ Pushes to default source (whatever that is):
 zippy push my-foo.zip --version 1.0.2-rc2
 ```
 
-### pack \<manifest-file-name\>.zippy --out \<output-path\>
+### pack \<manifest-file-name\>.zippy --out|--outputDirectory \<output-path\>
 
 ```
 zippy push my-foo.zippy --out ./packages
