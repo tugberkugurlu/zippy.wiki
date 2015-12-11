@@ -57,5 +57,10 @@ zippy push my-foo.zippy
 Zippy server communicates through HTTP and exposes some endpoints for the client to be able to handle install and push functionality. The below are the available endpoints:
 
 #### GET /packages?lookupTerm={lookupTerm}&skip={skip}&take={take}
-#### GET /packages/{packageName}
+Searches for the public packages.
+
+#### GET /packages/{packageName}?skip={skip}&take={take}
+List the versions of the specified packages.
+
 #### GET /packages/{packageName}/{semVer}
+Gets the package representation for the specified package and version in a format which is defined through `Accept` header.
