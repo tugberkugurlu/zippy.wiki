@@ -52,7 +52,7 @@ zippy push my-foo.zippy
 }
 ```
 
-## HTTP Service Reference
+## HTTP Endpoints Reference
 
 Zippy server communicates through HTTP and exposes some endpoints for the client to be able to handle install and push functionality. The below are the available endpoints:
 
