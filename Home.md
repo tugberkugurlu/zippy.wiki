@@ -64,3 +64,6 @@ List the versions of the specified packages.
 
 #### GET /packages/{packageName}/{semVer}
 Gets the package representation for the specified package and version in a format which is defined through `Accept` header.
+
+#### POST /packages
+Creates a package resource on the server for the content which is being sent through the request body.
